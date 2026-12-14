@@ -4,8 +4,8 @@ const translations = {
     { id: "about", en: "About", es: "Sobre mí" },
     { id: "experience", en: "Experience", es: "Experiencia" },
     { id: "education", en: "Education", es: "Educación" },
-    { id: "projects", en: "Projects", es: "Proyectos" },
     { id: "skills", en: "Skills", es: "Habilidades" },
+    { id: "projects", en: "Projects", es: "Proyectos" },
     { id: "certifications", en: "Certifications", es: "Certificaciones" },
     { id: "contact", en: "Contact", es: "Contacto" },
   ],
@@ -68,6 +68,8 @@ const translations = {
         </>
       ),
     },
+    ContactMe: { en: "Contact Me", es: "Contáctame" },
+    PhotoAlt: { en: "Photo of Daniel Echeveste", es: "Foto de Daniel Echeveste" },
   },
 
   Experience: {
@@ -76,7 +78,7 @@ const translations = {
     Ovan: {
       en: (
         <>
-          Worked as a Full Stack Developer at Ovan Gmbh, where I developed and
+          Worked as a Full Stack Developer at Ovan GmbH, where I developed and
           maintained web applications. Collaborated with cross-functional teams
           to design and implement new features, optimized application
           performance, and ensured code quality through code reviews.
@@ -87,13 +89,13 @@ const translations = {
       ),
       es: (
         <>
-          Trabajé como Desarrollador Full Stack en Ovan Gmbh, donde desarrollé y
+          Trabajé como Desarrollador Full Stack en Ovan GmbH, donde desarrollé y
           mantuve aplicaciones web. Colaboré con equipos multifuncionales para
           diseñar e implementar nuevas funciones, optimicé el rendimiento de la
           aplicación y aseguré la calidad del código a través de revisiones de
           código. Contribuí al desarrollo de aplicaciones web escalables y
           seguras que mejoran la experiencia del usuario y aumentan la
-          satisfacción
+          satisfacción del cliente.
         </>
       ),
     },
@@ -101,9 +103,9 @@ const translations = {
       en: (
         <>
           Created a comprehensive web application for a telecommunications
-          company, enabling the countant to manage customer accounts, track
-          payments, and generate invoices. improved customer service, and
-          enhanced financial management.
+          company, enabling the accountant to manage customer accounts, track
+          payments, and generate invoices. This improved customer service and
+          financial management.
         </>
       ),
       es: (
@@ -111,7 +113,7 @@ const translations = {
           Creé una aplicación web integral para una empresa de
           telecomunicaciones, que permite al contador gestionar las cuentas de
           los clientes, hacer un seguimiento de los pagos y generar facturas.
-          mejoró el servicio al cliente y mejoró la gestión financiera.
+          Esto mejoró la atención al cliente y la gestión financiera.
         </>
       ),
     },
@@ -152,8 +154,8 @@ const translations = {
     },
     Rincon: {
       Name: {
-        en: "Multiplatform Application Development Hight Technician",
-        es: "Tecnico superior en Desarrollo de Aplicaciones Multiplataforma",
+        en: "Multiplatform Application Development Higher Technician",
+        es: "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma",
       },
       University: {
         en: "El Rincon Study Center",
@@ -162,25 +164,21 @@ const translations = {
       Details: {
         en: (
           <>
-            is a Higher Vocational Training Degree that trains professionals in
+            A Higher Vocational Training Degree that trains professionals in
             the design, development and implementation of computer applications
-            that work on different operating systems operating systems and
-            devices. It is an official qualification with high demand in the job
-            market and a high average starting salary, which prepares you to
-            work as a mobile developer, software developer, database specialist
-            or entrepreneur, using languages such as Java, Kotlin and specific
+            that work on different operating systems and
+            devices. mobile developer, software developer, database specialist
+            , using languages such as Java, Kotlin and specific
             tools for multi-platform development.
           </>
         ),
         es: (
           <>
-            es un Grado Superior de Formación Profesional que forma a
+            Es un Grado Superior de Formación Profesional que forma a
             profesionales en el diseño, desarrollo e implementación de
             aplicaciones informáticas que funcionen en diferentes sistemas
-            operativos y dispositivos. Es una titulación oficial con alta
-            demanda laboral y un salario medio inicial elevado, que te prepara
-            para trabajar como desarrollador móvil, de software, especialista en
-            bases de datos o emprendedor, utilizando lenguajes como Java, Kotlin
+            operativos y dispositivos. desarrollador móvil, de software, especialista en
+            bases de datos , utilizando lenguajes como Java, Kotlin
             y herramientas específicas para el desarrollo multiplataforma.
           </>
         ),
@@ -190,6 +188,13 @@ const translations = {
   Skills: {
     en: "Skills",
     es: "Habilidades",
+    skill: { en: "Skill", es: "Habilidad" },
+    experience: { en: "Experience", es: "Experiencia" },
+    tabs: {
+      Frontend: { en: "Frontend", es: "Frontend" },
+      Backend: { en: "Backend", es: "Backend" },
+      SoftSkills: { en: "Soft Skills", es: "Habilidades blandas" },
+    },
     Frontend: {
       en: [
         ["TypeScript", "3 years"],
@@ -232,7 +237,7 @@ const translations = {
     },
     SoftSkills: {
       en: [
-        ["Comunication", "2 years"],
+        ["Communication", "2 years"],
         ["Teamwork", "2 years"],
         ["Time Management", "2 years"],
         ["Problem Solving", "2 years"],
@@ -291,8 +296,8 @@ const translations = {
           "Docker",
           "PHP",
         ],
-        image: "/imgs/weizenbaum.png",
-        gif: "/imgs/weizenbaum.gif",
+        image: "/projects/weizenbaum.webp",
+        video: "/projects/weizenbaum.mp4",
         link: "https://www.weizenbaum-institut.de/en/",
       },
       {
@@ -306,7 +311,7 @@ const translations = {
               The application was developed as a content management system,
               allowing editors to easily add content and media. To enable use
               without a database or web server, the application was made
-              available offline The system was exhibited at InnoTrans, the
+              available offline. The system was exhibited at InnoTrans, the
               world's largest trade fair for transport technology, in Berlin.
             </>
           ),
@@ -322,15 +327,13 @@ const translations = {
               base de datos o un servidor web, la aplicación se diseñó para
               estar disponible sin conexión. El sistema se exhibió en InnoTrans,
               la feria comercial más grande del mundo dedicada a la tecnología
-              del transporte, celebrada en Berlín. Traducción realizada con la
-              versión gratuita del traductor DeepL.com
+              del transporte, celebrada en Berlín.
             </>
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/Alstom-web-1.webp",
-        gif: "/imgs/Alstom.gif",
-        
+        image: "/projects/alstom.webp",
+        video: "/projects/alstom.mp4",
       },
       {
         title: "Visceral Medicine 2024",
@@ -361,8 +364,8 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/viszeralmedizin.png",
-        gif: "/imgs/viszeralmedizin.gif",
+        image: "/projects/viszeralmedizin.webp",
+        video: "/projects/viszeralmedizin.mp4",
         link: "https://www.viszeralmedizin.com/",
       },
       {
@@ -393,11 +396,11 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/hamburg.png",
-        gif: "/imgs/hamburg.gif",
+        image: "/projects/hamburg.webp",
+        video: "/projects/hamburg.mp4",
       },
       {
-        title: "VDI Zentrum ",
+        title: "VDI Zentrum",
         description: {
           en: (
             <>
@@ -426,8 +429,8 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/vdi.png",
-        gif: "/imgs/vdi.gif",
+        image: "/projects/vdi.webp",
+        video: "/projects/vdi.mp4",
         link: "https://www.ressource-deutschland.de/",
       },
       {
@@ -456,8 +459,8 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/axelspringer.png",
-        gif: "/imgs/axelspringer.gif",
+        image: "/projects/axelspringer.webp",
+        video: "/projects/axelspringer.mp4",
         link: "https://www.axelspringer.com/de/",
       },
       {
@@ -468,7 +471,7 @@ const translations = {
               <span className="font-bold">
                 Worked in this Website as an Ovan Developer <br />
               </span>
-              First, the TYPO3 system was updated to the latest version . During
+              First, the TYPO3 system was updated to the latest version. During
               this process, all extensions and the general code base were
               thoroughly tested, optimized, and cleaned up. Given the enormous
               demand for housing in Berlin, it is crucial that the system
@@ -493,8 +496,8 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/wbm.png",
-        gif: "/imgs/wbm.gif",
+        image: "/projects/wbm.webp",
+        video: "/projects/wbm.mp4",
         link: "https://wbm.de/",
       },
       {
@@ -526,12 +529,12 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/gegendasvergessen.png",
-        gif: "/imgs/gegendasvergessen.gif",
+        image: "/projects/gegendasvergessen.webp",
+        video: "/projects/gegendasvergessen.mp4",
         link: "https://www.dgvs-gegen-das-vergessen.de/",
       },
       {
-        title: "DGVS ",
+        title: "DGVS",
         description: {
           en: (
             <>
@@ -562,8 +565,8 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/dgvs.png",
-        gif: "/imgs/dgvs.gif",
+        image: "/projects/dgvs.webp",
+        video: "/projects/dgvs.mp4",
         link: "https://www.dgvs.de/",
       },
       {
@@ -597,16 +600,16 @@ const translations = {
           ),
         },
         technologies: ["Next.js", "Tailwind", "Vercel"],
-        image: "/imgs/pfandbrief.png",
-        gif: "/imgs/pfandbrief.gif",
+        image: "/projects/pfandbrief.webp",
+        video: "/projects/pfandbrief.mp4",
         link: "https://pfandbrief.market/en/",
       },
       {
-        title: "Shaders Lab ",
+        title: "Shaders Lab",
         description: {
           en: (
             <>
-              Personal Project <br></br>
+              Personal Project <br />
               <span className="font-bold">WEBGL</span>{" "}
               <span className="font-bold">SHADERS</span>, to create{" "}
               <span className="font-bold">unique</span> and{" "}
@@ -615,18 +618,18 @@ const translations = {
           ),
           es: (
             <>
-              Proyecto Personal <br></br>
+              Proyecto Personal <br />
               <span className="font-bold">WEBGL</span>{" "}
               <span className="font-bold">SHADERS</span>, para crear{" "}
-              experiencias <span className="font-bold">unicas</span> e{" "}
+              experiencias <span className="font-bold">únicas</span> e{" "}
               <span className="font-bold">interactivas </span> para los
               usuarios.
             </>
           ),
         },
         technologies: ["React", "Three.js", "GSAP"],
-        image: "/imgs/shaderslab.png",
-        gif: "/imgs/shaderslab.gif",
+        image: "/projects/shaderslab.webp",
+        video: "/projects/shaderslab.mp4",
         link: "https://daniel-echeveste.github.io/ShadersLab",
         github: "https://github.com/daniel-echeveste",
       },
@@ -647,6 +650,12 @@ const translations = {
     email: { en: "Email", es: "Correo" },
     message: { en: "Message", es: "Mensaje" },
     send: { en: "Send", es: "Enviar" },
+    validation: {
+      name: { en: "Name is required.", es: "El nombre es obligatorio." },
+      email: { en: "Email is required.", es: "El email es obligatorio." },
+      emailInvalid: { en: "Email is not valid.", es: "El email no es válido." },
+      message: { en: "Message cannot be empty.", es: "El mensaje no puede estar vacío." },
+    },
     sending: { en: "Sending...", es: "Enviando..." },
     success: {
       en: "Message sent successfully!",
@@ -656,6 +665,16 @@ const translations = {
       en: "Error sending message. Please try again.",
       es: "Error al enviar el mensaje. Por favor, inténtelo de nuevo.",
     },
+  },
+  Nav: {
+    downloadCV: { en: "Download Resume", es: "Descargar CV" },
+    cvFile: { en: "/files/DanielEcheCVeng.pdf", es: "/files/DanielEcheCVesp.pdf" },
+    menu: { en: "Open menu", es: "Abrir menú" },
+    darkMode: { en: "Toggle dark mode", es: "Cambiar modo oscuro" },
+    language: { en: "Switch to Spanish", es: "Cambiar a inglés" },
+  },
+  Footer: {
+    navigation: { en: "Navigation", es: "Navegación" },
   },
 };
 

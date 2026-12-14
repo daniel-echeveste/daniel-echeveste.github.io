@@ -1,35 +1,17 @@
 @import "tailwindcss";
 
 
-/* bloque theme para inyectar tus variables y keyframes */
 @theme {
-
-
+  /* Custom breakpoint used as `l:` (e.g. the "Download Resume" label) */
   --breakpoint-l: 1500px;
-
-
-  /* define animación */
-  --animate-footstep: footstep 0.8s ease-out forwards;
-
-  /* define keyframes */
-  @keyframes footstep {
-    0% {
-      opacity: 0;
-      transform: scale(0.5);
-    }
-
-    100% {
-      opacity: 0.7;
-      transform: scale(1);
-    }
-  }
-
-
-
 }
 
-/* incluye utilidades */
-@import "tailwindcss/utilities";
+/* Smooth anchor scrolling on desktop only (instant on mobile, as in the navbar) */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
 
 @layer utilities {
   .light .swiper-button-prev {
@@ -60,7 +42,7 @@
   .scrollbar-blue {
     /* Firefox */
     scrollbar-width: thin;
-    scrollbar-color: rgba(0.21, 0.034, 064.665, 0.5) rgba(255, 255, 255, 0.01);
+    scrollbar-color: rgba(0, 25, 91, 0.7) rgba(255, 255, 255, 0.01);
   }
   .scrollbar-light {
     /* Firefox */

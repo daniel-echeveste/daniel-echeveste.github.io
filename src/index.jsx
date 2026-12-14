@@ -1,11 +1,10 @@
-import './styles/style.css'
-import ReactDOM from 'react-dom/client'
-import App from './App.jsx'
+import "./styles/style.css";
+import { StrictMode } from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App.jsx";
 
-
-const root = ReactDOM.createRoot(document.querySelector('#root'))
-
-root.render(<>
-    <App></App>
-</>
-)
+ReactDOM.createRoot(document.querySelector("#root")).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);

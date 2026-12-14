@@ -1,17 +1,19 @@
-import { useGLTF} from "@react-three/drei"
+import { useEffect } from "react";
+import { useGLTF } from "@react-three/drei";
+import { BackSide } from "three";
 
+export default function WorkingManModel(props) {
+  const { scene } = useGLTF("/models/working-man.glb");
 
-export default function Island1(args){
-    const model = useGLTF('models/working-man.glb')
-    console.log(args);
-    model.scene.traverse((child) => {
-    if (child.isMesh) {
-      child.castShadow = true;
-      child.receiveShadow = true;
-      // Opcional: garantiza sombras más suaves
-      child.material.shadowSide = 2; // THREE.BackSide
-    }
-  });
-    return <primitive object={model.scene} castShadow  receiveShadow  {...args}/>
+  useEffect(() => {
+    scene.traverse((child) => {
+      if (child.isMesh) {
+        child.castShadow = true;
+        child.receiveShadow = true;
+        child.material.shadowSide = BackSide;
+      }
+    });
+  }, [scene]);
+
+  return <primitive object={scene} {...props} />;
 }
-useGLTF.preload('models/working-man.glb')
